@@ -1,0 +1,465 @@
+[gd_scene load_steps=96 format=3 uid="uid://bvv32h3ax2hsi"]
+
+[ext_resource type="Script" uid="uid://b48yh888nisnt" path="res://assets/scripts/global scripts/player1.gd" id="1_ujl30"]
+[ext_resource type="Texture2D" uid="uid://dkfel1qs1sf0k" path="res://assets/sprites/animations/bridget/bridget_0001.bmp" id="2_fulsm"]
+[ext_resource type="Texture2D" uid="uid://dptntof6gy1h5" path="res://assets/sprites/animations/bridget/bridget_0177.bmp" id="2_mx1m4"]
+[ext_resource type="Texture2D" uid="uid://bhl08dspg3n3o" path="res://assets/sprites/animations/bridget/bridget_0178.bmp" id="3_4gjji"]
+[ext_resource type="Texture2D" uid="uid://ccubkg1ab0pks" path="res://assets/sprites/animations/bridget/bridget_0002.bmp" id="3_4r5pv"]
+[ext_resource type="Texture2D" uid="uid://ca3r0b340vwev" path="res://assets/sprites/animations/bridget/bridget_0003.bmp" id="4_60mlk"]
+[ext_resource type="Texture2D" uid="uid://dsfnmiqbpv83d" path="res://assets/sprites/animations/bridget/bridget_0179.bmp" id="4_u2ulf"]
+[ext_resource type="Texture2D" uid="uid://cj3nt4xwpoksj" path="res://assets/sprites/animations/bridget/bridget_0180.bmp" id="5_6e8lb"]
+[ext_resource type="Texture2D" uid="uid://b6e1lfmy3hexn" path="res://assets/sprites/animations/bridget/bridget_0004.bmp" id="5_i4ail"]
+[ext_resource type="Texture2D" uid="uid://drfx53biek74i" path="res://assets/sprites/animations/bridget/bridget_0181.bmp" id="6_2gdjj"]
+[ext_resource type="Texture2D" uid="uid://c3iulg3l61hs" path="res://assets/sprites/animations/bridget/bridget_0005.bmp" id="6_a38lo"]
+[ext_resource type="Texture2D" uid="uid://pyureopka31u" path="res://assets/sprites/animations/bridget/bridget_0006.bmp" id="7_4ni07"]
+[ext_resource type="Texture2D" uid="uid://bddxxodqqx7yp" path="res://assets/sprites/animations/bridget/bridget_0182.bmp" id="7_sc3ue"]
+[ext_resource type="Texture2D" uid="uid://d23obdv1q4xkq" path="res://assets/sprites/animations/bridget/bridget_0007.bmp" id="8_l71n6"]
+[ext_resource type="Texture2D" uid="uid://btjq8tig1k5p5" path="res://assets/sprites/animations/bridget/bridget_0183.bmp" id="8_lxlsd"]
+[ext_resource type="Texture2D" uid="uid://dra2fmaxbfaky" path="res://assets/sprites/animations/bridget/bridget_0184.bmp" id="9_ha2mi"]
+[ext_resource type="Texture2D" uid="uid://cy2w2wdknb80k" path="res://assets/sprites/animations/bridget/bridget_0008.bmp" id="9_ke2ow"]
+[ext_resource type="Texture2D" uid="uid://bbpryaltj4vst" path="res://assets/sprites/animations/bridget/bridget_0185.bmp" id="10_apa73"]
+[ext_resource type="Texture2D" uid="uid://bqnlom12nykts" path="res://assets/sprites/animations/bridget/bridget_0009.bmp" id="10_ujl30"]
+[ext_resource type="Texture2D" uid="uid://bbwfatt1cjm00" path="res://assets/sprites/animations/bridget/bridget_0010.bmp" id="11_31cv2"]
+[ext_resource type="Texture2D" uid="uid://d31hwtipkxtsm" path="res://assets/sprites/animations/bridget/bridget_0186.bmp" id="11_74r1k"]
+[ext_resource type="Texture2D" uid="uid://da0ytacr87txm" path="res://assets/sprites/animations/bridget/bridget_0011.bmp" id="12_pf23h"]
+[ext_resource type="Texture2D" uid="uid://dw0s87gwlsksl" path="res://assets/sprites/animations/bridget/pal/bridget-pal_0000.bmp" id="13_dt7fs"]
+[ext_resource type="Texture2D" uid="uid://b3qijsqvaho2a" path="res://assets/sprites/animations/bridget/bridget_0073.bmp" id="14_ujl30"]
+[ext_resource type="Texture2D" uid="uid://bsi0iadf8ybyo" path="res://assets/sprites/animations/bridget/bridget_0074.bmp" id="15_31cv2"]
+[ext_resource type="Texture2D" uid="uid://dl83fkw8jhosu" path="res://assets/sprites/animations/bridget/bridget_0075.bmp" id="16_pf23h"]
+[ext_resource type="Texture2D" uid="uid://c0dg6d4s5f0tl" path="res://assets/sprites/animations/bridget/bridget_0076.bmp" id="17_dt7fs"]
+[ext_resource type="Texture2D" uid="uid://br0dwr1ngcx0p" path="res://assets/sprites/animations/bridget/bridget_0077.bmp" id="18_wqfne"]
+[ext_resource type="Texture2D" uid="uid://8dalkp35rtun" path="res://assets/sprites/animations/bridget/bridget_0078.bmp" id="19_wnwbv"]
+[ext_resource type="Texture2D" uid="uid://bmpqd0u15qay5" path="res://assets/sprites/animations/bridget/bridget_0079.bmp" id="20_gl8cc"]
+[ext_resource type="Texture2D" uid="uid://c10fowk8536js" path="res://assets/sprites/animations/bridget/bridget_0080.bmp" id="21_487ah"]
+[ext_resource type="Texture2D" uid="uid://dy4ivc1nhj0ev" path="res://assets/sprites/animations/bridget/bridget_0247.bmp" id="24_8svfe"]
+[ext_resource type="Texture2D" uid="uid://c3v6v14ry1wbd" path="res://assets/sprites/animations/bridget/bridget_0797.bmp" id="24_lxlsd"]
+[ext_resource type="Texture2D" uid="uid://ecc6kraief5l" path="res://assets/sprites/animations/bridget/bridget_0248.bmp" id="25_2a3c5"]
+[ext_resource type="Texture2D" uid="uid://wsprklr2hlxf" path="res://assets/sprites/animations/bridget/bridget_0796.bmp" id="25_ha2mi"]
+[ext_resource type="Texture2D" uid="uid://wdj7hfrrk6w8" path="res://assets/sprites/animations/bridget/bridget_0249.bmp" id="26_42b1b"]
+[ext_resource type="Texture2D" uid="uid://dwfstjbm3v8p8" path="res://assets/sprites/animations/bridget/bridget_0794.bmp" id="26_apa73"]
+[ext_resource type="Script" uid="uid://rfrb5onjjm48" path="res://assets/scripts/states/state.gd" id="27_31cv2"]
+[ext_resource type="Texture2D" uid="uid://dybyquv35sjsw" path="res://assets/sprites/animations/bridget/bridget_0795.bmp" id="27_74r1k"]
+[ext_resource type="Texture2D" uid="uid://b4foye1aix82w" path="res://assets/sprites/animations/bridget/bridget_0250.bmp" id="27_h7ic4"]
+[ext_resource type="Texture2D" uid="uid://dfqgxyq114nnx" path="res://assets/sprites/animations/bridget/bridget_0798.bmp" id="28_8svfe"]
+[ext_resource type="Texture2D" uid="uid://b1pxcnkeauwyx" path="res://assets/sprites/animations/bridget/bridget_0251.bmp" id="28_au7lq"]
+[ext_resource type="Script" uid="uid://dt0pdafqob0y4" path="res://assets/scripts/states/idle.gd" id="28_pf23h"]
+[ext_resource type="Script" uid="uid://obtm0wopgh23" path="res://assets/scripts/states/run.gd" id="29_dt7fs"]
+[ext_resource type="Texture2D" uid="uid://c0tau3688c7lm" path="res://assets/sprites/animations/bridget/bridget_0252.bmp" id="29_nubpm"]
+[ext_resource type="Texture2D" uid="uid://bc5jo2e553uql" path="res://assets/sprites/animations/bridget/bridget_0253.bmp" id="30_ua5cf"]
+[ext_resource type="Script" uid="uid://dnt4gd0mn1hkh" path="res://assets/scripts/states/jump.gd" id="30_wnwbv"]
+[ext_resource type="Texture2D" uid="uid://cbpxswarinf3d" path="res://assets/sprites/animations/bridget/bridget_0254.bmp" id="31_51ujp"]
+[ext_resource type="Script" uid="uid://duvxhw3sr1tox" path="res://assets/scripts/states/fall.gd" id="31_gl8cc"]
+[ext_resource type="Texture2D" uid="uid://b0rgw2ls4d56e" path="res://assets/sprites/animations/bridget/bridget_0255.bmp" id="32_tk41t"]
+[ext_resource type="Texture2D" uid="uid://d4e68fqfhea3f" path="res://assets/sprites/animations/bridget/bridget_0256.bmp" id="33_fuw3a"]
+[ext_resource type="Texture2D" uid="uid://b4ivf5osu2nnk" path="res://assets/sprites/animations/bridget/bridget_0257.bmp" id="34_8txt3"]
+[ext_resource type="Texture2D" uid="uid://nuqxcnjhbiax" path="res://assets/sprites/animations/bridget/bridget_0645.bmp" id="48_2a3c5"]
+[ext_resource type="Script" uid="uid://daaefns2s5ax6" path="res://assets/scripts/states/special.gd" id="48_4gjji"]
+[ext_resource type="Texture2D" uid="uid://den2cea2mohd1" path="res://assets/sprites/animations/bridget/bridget_0646.bmp" id="49_42b1b"]
+[ext_resource type="Texture2D" uid="uid://dbeyaw6voy4xw" path="res://assets/sprites/animations/bridget/bridget_0647.bmp" id="50_h7ic4"]
+[ext_resource type="Texture2D" uid="uid://dralh70sw4j11" path="res://assets/sprites/animations/bridget/bridget_0648.bmp" id="51_au7lq"]
+[ext_resource type="Texture2D" uid="uid://11eg2pi3b142" path="res://assets/sprites/animations/bridget/bridget_0649.bmp" id="52_nubpm"]
+[ext_resource type="Texture2D" uid="uid://ca5ev7infvcx6" path="res://assets/sprites/animations/bridget/bridget_0187.bmp" id="53_mwp2n"]
+[ext_resource type="Texture2D" uid="uid://bm6gifba6jfsh" path="res://assets/sprites/animations/bridget/bridget_0188.bmp" id="54_0yhus"]
+[ext_resource type="Texture2D" uid="uid://bcymrho6dy71h" path="res://assets/sprites/animations/bridget/bridget_0189.bmp" id="55_jlll7"]
+[ext_resource type="Texture2D" uid="uid://b2d8t2xnfupq1" path="res://assets/sprites/animations/bridget/bridget_0190.bmp" id="56_qk6i7"]
+[ext_resource type="Texture2D" uid="uid://bu5g5qegwitnf" path="res://assets/sprites/animations/bridget/bridget_0191.bmp" id="57_6c3st"]
+[ext_resource type="Texture2D" uid="uid://bhvybcola1o3i" path="res://assets/sprites/animations/bridget/bridget_0192.bmp" id="58_1da1t"]
+[ext_resource type="Texture2D" uid="uid://cj6w463iaklan" path="res://assets/sprites/animations/bridget/bridget_0193.bmp" id="59_p21yu"]
+[ext_resource type="Texture2D" uid="uid://csx3xcah3pgjb" path="res://assets/sprites/animations/bridget/bridget_0194.bmp" id="60_irpag"]
+[ext_resource type="Texture2D" uid="uid://cakw61dx66bbn" path="res://assets/sprites/animations/bridget/bridget_0195.bmp" id="61_bpsgo"]
+[ext_resource type="Texture2D" uid="uid://ba2fmww1b8ohr" path="res://assets/sprites/animations/bridget/bridget_0196.bmp" id="62_jx8is"]
+[ext_resource type="Texture2D" uid="uid://cjrdwr6w6ut0m" path="res://assets/sprites/animations/bridget/bridget_0197.bmp" id="63_vx63k"]
+[ext_resource type="Texture2D" uid="uid://skvoljhvwj2s" path="res://assets/sprites/animations/bridget/bridget_0198.bmp" id="64_lw0jh"]
+[ext_resource type="Texture2D" uid="uid://bch6d27ay5220" path="res://assets/sprites/animations/bridget/bridget_0199.bmp" id="65_ry8ed"]
+[ext_resource type="Texture2D" uid="uid://ftyy6o0nf1ay" path="res://assets/sprites/animations/bridget/bridget_0200.bmp" id="66_au8ao"]
+[ext_resource type="Texture2D" uid="uid://bhgj450frbbis" path="res://assets/sprites/animations/bridget/bridget_0201.bmp" id="67_w5j5w"]
+[ext_resource type="Texture2D" uid="uid://dqj455w17fu0n" path="res://assets/sprites/animations/bridget/bridget_0202.bmp" id="68_cbf1i"]
+[ext_resource type="Texture2D" uid="uid://wx5s7pvg6so0" path="res://assets/sprites/animations/bridget/bridget_0203.bmp" id="69_4vfid"]
+[ext_resource type="Texture2D" uid="uid://dtp82fq45ssfx" path="res://assets/sprites/animations/bridget/bridget_0215.bmp" id="70_au8ao"]
+[ext_resource type="Texture2D" uid="uid://m4pbuhjdaok" path="res://assets/sprites/animations/bridget/bridget_0216.bmp" id="71_w5j5w"]
+[ext_resource type="Texture2D" uid="uid://bsp7itjsrpl1m" path="res://assets/sprites/animations/bridget/bridget_0217.bmp" id="72_cbf1i"]
+[ext_resource type="Texture2D" uid="uid://i8vloaa6g8q" path="res://assets/sprites/animations/bridget/bridget_0218.bmp" id="73_4vfid"]
+[ext_resource type="Texture2D" uid="uid://ceobd21wbh6np" path="res://assets/sprites/animations/bridget/bridget_0219.bmp" id="74_ljgr3"]
+[ext_resource type="Texture2D" uid="uid://dbm6iyslttmgs" path="res://assets/sprites/animations/bridget/bridget_0220.bmp" id="75_fr8ja"]
+[ext_resource type="Script" uid="uid://c7ysweewhbels" path="res://assets/scripts/states/taunt.gd" id="76_0yhus"]
+[ext_resource type="Texture2D" uid="uid://d2bx41vf1c570" path="res://assets/sprites/animations/bridget/bridget_0221.bmp" id="76_gvmy4"]
+[ext_resource type="Texture2D" uid="uid://c2vmv2ox7lnbj" path="res://assets/sprites/animations/bridget/bridget_0222.bmp" id="77_fcu33"]
+[ext_resource type="Texture2D" uid="uid://deo1by6e7rxay" path="res://assets/sprites/animations/bridget/bridget_0223.bmp" id="78_qmsq4"]
+[ext_resource type="Texture2D" uid="uid://baev1eaitjfk5" path="res://assets/sprites/animations/bridget/bridget_0224.bmp" id="79_5vs2b"]
+[ext_resource type="Texture2D" uid="uid://hrnddko87buw" path="res://assets/sprites/animations/bridget/bridget_0225.bmp" id="80_a7i4v"]
+[ext_resource type="Texture2D" uid="uid://vt4jx6kny8ws" path="res://assets/sprites/animations/bridget/bridget_0226.bmp" id="81_b5l0c"]
+[ext_resource type="Script" uid="uid://crx1tlcae24mj" path="res://assets/scripts/states/kick.gd" id="89_w5j5w"]
+[ext_resource type="Texture2D" uid="uid://bn566s07qtg47" path="res://assets/sprites/recording_squ1.png" id="90_cbf1i"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4r5pv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_mx1m4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_4gjji")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_u2ulf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_6e8lb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2gdjj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_sc3ue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_lxlsd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ha2mi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_apa73")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_74r1k")
+}],
+"loop": true,
+"name": &"Kick",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24_lxlsd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ha2mi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_lxlsd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_apa73")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_74r1k")
+}],
+"loop": true,
+"name": &"fall",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_fulsm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_4r5pv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_60mlk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_i4ail")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_a38lo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4ni07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_l71n6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ke2ow")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ujl30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_31cv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_pf23h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_dt7fs")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_74r1k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ha2mi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_lxlsd")
+}, {
+"duration": 5.0,
+"texture": ExtResource("28_8svfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_lxlsd")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24_8svfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_2a3c5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_42b1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_h7ic4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_au7lq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_nubpm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_ua5cf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_51ujp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_tk41t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_fuw3a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_8txt3")
+}],
+"loop": true,
+"name": &"low",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_ujl30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_31cv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_pf23h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_dt7fs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_wqfne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_wnwbv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_gl8cc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_487ah")
+}],
+"loop": true,
+"name": &"run",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("48_2a3c5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_42b1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_h7ic4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_au7lq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_nubpm")
+}],
+"loop": true,
+"name": &"special",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("53_mwp2n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_0yhus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_jlll7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_qk6i7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_6c3st")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_1da1t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_p21yu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_irpag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_bpsgo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_jx8is")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_vx63k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_lw0jh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_ry8ed")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_au8ao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_w5j5w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_cbf1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_4vfid")
+}],
+"loop": true,
+"name": &"splits",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("70_au8ao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_w5j5w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_cbf1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_4vfid")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_ljgr3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_fr8ja")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_gvmy4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_fcu33")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_qmsq4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_5vs2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_a7i4v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_b5l0c")
+}],
+"loop": true,
+"name": &"taunt",
+"speed": 12.0
+}]
+
+[sub_resource type="AnimationNodeBlendSpace2D" id="AnimationNodeBlendSpace2D_au8ao"]
+
+[sub_resource type="Animation" id="Animation_w5j5w"]
+length = 0.001
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_cbf1i"]
+_data = {
+&"RESET": SubResource("Animation_w5j5w")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fulsm"]
+size = Vector2(115, 213)
+
+[node name="player1" type="CharacterBody2D"]
+script = ExtResource("1_ujl30")
+gravity = 1000.0
+jump_force = 800.0
+speed = 400.0
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(2.0000076, 4)
+scale = Vector2(1.5416666, 1.5416666)
+texture = ExtResource("90_cbf1i")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_4r5pv")
+animation = &"idle"
+autoplay = "idle"
+frame = 1
+
+[node name="AnimationTree" type="AnimationTree" parent="AnimatedSprite2D"]
+root_node = NodePath("../..")
+tree_root = SubResource("AnimationNodeBlendSpace2D_au8ao")
+anim_player = NodePath("../AnimationPlayer")
+parameters/blend_position = Vector2(0, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="AnimatedSprite2D"]
+root_node = NodePath("../..")
+libraries = {
+&"": SubResource("AnimationLibrary_cbf1i")
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-7, 3)
+shape = SubResource("RectangleShape2D_fulsm")
+
+[node name="state" type="Node" parent="."]
+script = ExtResource("27_31cv2")
+
+[node name="Idle" type="Node" parent="."]
+script = ExtResource("28_pf23h")
+
+[node name="Run" type="Node" parent="."]
+script = ExtResource("29_dt7fs")
+
+[node name="Jump" type="Node" parent="."]
+script = ExtResource("30_wnwbv")
+
+[node name="Fall" type="Node" parent="."]
+script = ExtResource("31_gl8cc")
+
+[node name="Special" type="Node" parent="."]
+script = ExtResource("48_4gjji")
+
+[node name="Taunt" type="Node" parent="."]
+script = ExtResource("76_0yhus")
+
+[node name="kick" type="Node" parent="."]
+script = ExtResource("89_w5j5w")
